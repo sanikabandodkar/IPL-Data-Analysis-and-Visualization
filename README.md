@@ -1,4 +1,4 @@
-# IPL Data Analysis and Visualization 🏏
+# IPL Data Analysis and Visualization 
 
 ## Overview
 An independent exploratory data analysis project focused on Indian Premier League (IPL) cricket statistics. Using Python and data visualization libraries, this project explores match outcomes, team performance, player statistics and various trends across IPL matches.
